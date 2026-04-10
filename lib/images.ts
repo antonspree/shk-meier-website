@@ -1,0 +1,39 @@
+/** Zentrale Unsplash-URLs für next/image */
+export const images = {
+  heroHome:
+    "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=80",
+  heizung:
+    "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80",
+  sanitaer:
+    "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80",
+  klima:
+    "https://images.unsplash.com/photo-1631545240016-9b8cd6f65e35?w=800&q=80",
+  notdienst:
+    "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1200&q=80",
+  tradesman:
+    "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=900&q=80",
+  team1:
+    "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+  team2:
+    "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80",
+  team3:
+    "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80",
+  projekt1:
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+  projekt2:
+    "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80",
+  projekt3:
+    "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80",
+  blogHeizung:
+    "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&q=80",
+  blogWasser:
+    "https://images.unsplash.com/photo-1585704032915-c3400ca193e3?w=900&q=80",
+  blogKlima:
+    "https://images.unsplash.com/photo-1631545240016-9b8cd6f65e35?w=900&q=80",
+  blogRohr:
+    "https://images.unsplash.com/photo-1607472586890-373e7721dbd5?w=900&q=80",
+  blogSanierung:
+    "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=900&q=80",
+  blogDsgvo:
+    "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&q=80",
+} as const;
